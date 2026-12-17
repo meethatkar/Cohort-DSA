@@ -1,4 +1,4 @@
-const prompt = require('prompt-sync')();
+const prompt = require("prompt-sync")();
 let n = Number(prompt("Enter number of patterns you want to print (1-16): "));
 
 // // SQUARE PATTERN
@@ -18,12 +18,15 @@ let n = Number(prompt("Enter number of patterns you want to print (1-16): "));
 //   console.log();
 // }
 
-
 // // INVERTED RIGHT ANGLE TRIANGLE
 // for(let i=1; i<=n; i++){
 //   for(let j=n; j >= i; j--){
 //     process.stdout.write("* ");
 //   }
+// // OR
+// // for(let i=1; i<=n-j+1; i++){
+// //   process.stdout.write("* ");
+// // }
 //   console.log();
 // }
 

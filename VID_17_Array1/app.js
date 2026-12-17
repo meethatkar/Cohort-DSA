@@ -12,20 +12,21 @@ let main_arr = [23, 42, 75, 28, 94, 85, 32, 98, 1];
 // arr1.pop();
 // console.log(arr1);
 
+// EXTRA:- Predict the output:
+// let newArr = new Array(4);
+// newArr.push(100);
+// console.log(newArr);
 
 // QUESTION 2:- (SUM OF ALL ARR ELEMS)
-
 
 // QUESTION 3:- FIND MAX NUM IN ARR.        (AI REVIEW 10/10)
 // let maxNum = main_arr[0];       //EARLIER IT WAS 0, BUT IF AN ARRAY CONTINS NEGATIVE NUMS THEN IT WILL DISPLAY WRONG OUTPUT, SO STORING ARR[0] NOW.
 // for(let i=1; i<main_arr.length; i++){         //started loop with i=1; cause already arr[0] is stored as maxNum;
 //   if(main_arr[i] > maxNum){
 //     maxNum = main_arr[i];
-//   }  
+//   }
 // }
 // console.log("MAx Num: ", maxNum);
-
-
 
 // QUESTION 4:- FIND 2ND MAX ELEMENT.     (AI REVIEW 10/10)
 // let maxNum = main_arr[0];
@@ -54,8 +55,6 @@ let main_arr = [23, 42, 75, 28, 94, 85, 32, 98, 1];
 //   console.log("Second Max:", secMax);
 // }
 
-
-
 // QUESTION 5:- Reverse arr without using new arr.
 // let i=0, j=main_arr.length-1;
 // let temp;
@@ -66,7 +65,6 @@ let main_arr = [23, 42, 75, 28, 94, 85, 32, 98, 1];
 //   i++; j--
 // }
 // console.log(main_arr);
-
 
 // // QUESTION 6:- KEEP ALL 0 TO LEFT AND ALL 1 TO RIGHT IN MIXED ARRAY OF 0 & 1.
 // let mixed_arr = [0, 1, 1, 0, 1, 0 ,0];
@@ -95,3 +93,18 @@ let main_arr = [23, 42, 75, 28, 94, 85, 32, 98, 1];
 //   i++;
 // }
 // console.log("Sorted Arr: ", pos_neg_arr);
+
+// //EXTRA:- Reverse Array without new array and swapping it's num wihtout extra variable.
+// let arr = [1,2, 3, 4, 5, 6];
+// let k=0;
+// let l=arr.length-1;
+// for(let i=0;i<arr.length; i++){
+//     if(k<l){
+//         arr[k] = arr[k]+arr[l];     //1+6 = 7;
+//         arr[l] = arr[k] - arr[l];   //7-6 = 1;
+//         arr[k] = arr[k] - arr[l];   //7-1 = 6;
+//         k++;
+//         l--;
+//     }
+// }
+// console.log("REV: ", arr)
